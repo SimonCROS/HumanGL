@@ -11,6 +11,7 @@
 #include "Engine/EngineComponent.h"
 #include "Engine/Mesh.h"
 #include <utility>
+#include <optional>
 
 class Animator final : public EngineComponent
 {

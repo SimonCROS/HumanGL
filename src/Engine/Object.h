@@ -6,6 +6,7 @@
 #define OBJECT_H
 #include <memory>
 #include <unordered_set>
+#include <optional>
 
 #include "EngineComponent.h"
 #include "Mesh.h"
