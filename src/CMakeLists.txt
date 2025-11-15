@@ -58,7 +58,6 @@ add_executable(HumanGL
 
         Utility/EnumHelpers.h
         Utility/StridedIterator.h
-        Utility/VectorMultiMap.h
 
         InterfaceBlocks/DisplayInterfaceBlock.cpp
         InterfaceBlocks/DisplayInterfaceBlock.h

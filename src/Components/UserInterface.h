@@ -6,10 +6,10 @@
 #define USERINTERFACE_H
 
 #include <imgui.h>
+#include <flat_map>
 
 #include "Engine/Engine.h"
 #include "Engine/EngineComponent.h"
-#include "Utility/VectorMultiMap.h"
 
 class MeshRenderer;
 
@@ -49,7 +49,7 @@ protected:
     std::string m_name;
     ImguiWindowData m_windowData;
 
-    VectorMultiMap<float, std::unique_ptr<InterfaceBlock>> m_blocks;
+    std::flat_multimap<float, std::unique_ptr<InterfaceBlock>> m_blocks;
 
 public:
     explicit UserInterface(Object& object, const std::string_view& name = "default interface", const ImguiWindowData& windowData = {});

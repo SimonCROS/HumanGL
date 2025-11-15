@@ -26,7 +26,7 @@ auto UserInterface::onUpdate(Engine& engine) -> void
     uint16_t index = 0;
     for (const auto& entry : m_blocks)
     {
-        entry.value->onDrawUI(index, engine, *this);
+        entry.second->onDrawUI(index, engine, *this);
         if (index < m_blocks.size() - 1)
             InterfaceBlock::addSeparator();
         ++index;
